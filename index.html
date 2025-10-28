@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>激動の10年:冷戦終結と55年体制の崩壊</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Lucide Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;700;800&display=swap');
+        body {
+            font-family: 'Noto Sans JP', 'Inter', sans-serif;
+            background-color: #eef2ff; /* Light indigo background */
+        }
+        .card {
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        /* Quiz specific styles for cleaner feedback */
+        .correct-answer {
+            @apply bg-green-200 border-green-600;
+        }
+        .incorrect-answer {
+            @apply bg-red-200 border-red-600;
+        }
+        .selected-answer {
+            @apply bg-blue-200 border-blue-600 font-bold;
+        }
+        .option-button {
+            @apply bg-white border border-gray-300 hover:bg-teal-100 cursor-pointer;
+        }
+        /* カスタムスタイル: クリック可能であることを強調 */
+        .timeline-item:hover .summary-content {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="p-4 md:p-10">
+
+    <div class="max-w-7xl mx-auto">
+        <!-- Header -->
+        <header class="text-center py-12 mb-10 bg-white card rounded-3xl border-b-4 border-indigo-600">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-indigo-800 mb-2 tracking-tight">
+                冷戦の終結と55年体制の崩壊
+            </h1>
+            <p class="text-xl text-gray-600 font-medium">1980年代末から1990年代の国際・国内の大きな転換点</p>
+        </header>
+
+        <!-- Main Content Layout -->
+        <main class="space-y-12">
+
+            <!-- Section 1, 2, 3 (省略) -->
+            <!-- ... (前回の内容から変更なし) ... -->
+            <section class="bg-white p-8 rounded-xl card">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-indigo-500 pl-4">
+                    1. 国際情勢の激変：冷戦の終結
+                </h2>
+                <div class="space-y-6 text-gray-700">
+                    <h3 class="font-bold text-2xl mb-2 text-indigo-700 flex items-center">
+                        <span data-lucide="RefreshCcw" class="w-6 h-6 mr-3"></span>
+                        新冷戦とペレストロイカ
+                    </h3>
+                    <div class="p-4 bg-indigo-100 rounded-lg text-lg border-l-4 border-indigo-500 shadow-sm space-y-3">
+                        <p>1980年代、<strong class="text-blue-600">①レーガン大統領</strong>が対ソ対決姿勢を明確化し、<strong class="text-red-600">②新冷戦</strong>の時代となりました。</p>
+                        <p class="pt-3 border-t border-indigo-200">ソ連では1985年に<strong class="text-blue-600">③ゴルバチョフ</strong>による<strong class="text-red-600">④ペレストロイカ</strong>（「改革」）が進められました。</p>
+                    </div>
+                    <h3 class="font-bold text-2xl mb-2 text-indigo-700 flex items-center pt-4 border-t border-indigo-200">
+                        <span data-lucide="Feather" class="w-6 h-6 mr-3"></span>
+                        冷戦終結とドイツ統一
+                    </h3>
+                    <div class="p-4 bg-indigo-200 rounded-lg text-lg border-l-4 border-indigo-600 shadow-sm space-y-3">
+                        <p><strong class="font-bold text-indigo-800">1989年 マルタ会談:</strong> ブッシュ大統領とゴルバチョフ書記長が会談し、<strong class="text-red-600">冷戦の終結が宣言</strong>されました。</p>
+                        <p class="pt-3 border-t border-indigo-300"><strong class="font-bold text-indigo-800">1989年:</strong> ドイツで<strong class="text-red-600">⑥ベルリンの壁が崩壊。</strong>翌年、東西ドイツが統一されました。</p>
+                        <p class="pt-3 border-t border-indigo-300"><strong class="font-bold text-indigo-800">1991年:</strong> <strong class="text-red-600">ソ連が解体。</strong></p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white p-8 rounded-xl card">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-amber-500 pl-4">
+                    2. 日米経済摩擦と円高の時代
+                </h2>
+                <div class="space-y-6 text-gray-700">
+                    <h3 class="font-bold text-2xl mb-2 text-amber-700 flex items-center">
+                        <span data-lucide="Scale" class="w-6 h-6 mr-3"></span>
+                        経済摩擦と円高の進行
+                    </h3>
+                    <div class="p-4 bg-amber-100 rounded-lg text-lg border-l-4 border-amber-500 shadow-sm space-y-3">
+                        <p>日本の大幅な対米貿易黒字と、米国の抱える<strong class="text-red-600">⑦「双子の赤字」</strong>（貿易・財政赤字）により、貿易摩擦が激化しました。</p>
+                        <p class="pt-3 border-t border-amber-200">G5で開催された<strong class="text-blue-600">⑧プラザ合意</strong>によりドル高是正のための協調介入が図られ、急速な<strong class="text-red-600">円高</strong>が進行しました。</p>
+                    </div>
+                    <h3 class="font-bold text-2xl mb-2 text-amber-700 flex items-center pt-4 border-t border-amber-200">
+                        <span data-lucide="LockOpen" class="w-6 h-6 mr-3"></span>
+                        市場開放の決定
+                    </h3>
+                    <div class="p-4 bg-amber-200 rounded-lg text-lg border-l-4 border-amber-600 shadow-sm space-y-3">
+                        <p><strong class="text-blue-600">⑨牛肉・オレンジの輸入自由化</strong> (1988年)</p>
+                        <p class="pt-3 border-t border-amber-300"><strong class="text-blue-600">⑩米市場の部分開放</strong> (1993年)</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white p-8 rounded-xl card">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-purple-500 pl-4">
+                    3. 日本の政治：政権交代と55年体制の崩壊
+                </h2>
+                <div class="space-y-6 text-gray-700">
+                    <h3 class="font-bold text-2xl mb-2 text-purple-700 flex items-center">
+                        <span data-lucide="Layers" class="w-6 h-6 mr-3"></span>
+                        国際貢献とPKO協力法
+                    </h3>
+                    <div class="p-4 bg-purple-100 rounded-lg text-lg border-l-4 border-purple-500 shadow-sm space-y-3">
+                        <p><strong class="text-blue-600">⑭海部俊樹内閣</strong>は湾岸戦争に対し資金援助のみを行い、国際社会から批判を受けました。</p>
+                        <p class="pt-3 border-t border-purple-200"><strong class="text-blue-600">⑯宮沢喜一内閣</strong>は1992年に<strong class="text-red-600">⑰PKO協力法</strong>を制定し、国連平和維持活動への自衛隊派遣を可能にしました。</p>
+                    </div>
+                    <h3 class="font-bold text-2xl mb-2 text-purple-700 flex items-center pt-4 border-t border-purple-200">
+                        <span data-lucide="Split" class="w-6 h-6 mr-3"></span>
+                        汚職事件と歴史的な政権交代
+                    </h3>
+                    <div class="p-4 bg-red-50 rounded-lg text-lg border-l-4 border-red-500 shadow-sm space-y-3">
+                         <p><strong class="text-blue-600">⑪竹下登内閣</strong>は<strong class="text-red-600">⑫リクルート事件</strong>と消費税導入で退陣し、政権の動揺が続きました。</p>
+                         <p class="pt-3 border-t border-red-200">1993年に自民党が分裂し、<strong class="text-red-600">過半数を失いました。</strong></p>
+                         <p class="pt-3 border-t border-red-200"><strong class="text-blue-600">⑳細川護熙</strong>氏が首相に就任。初の政権交代が実現し、<strong class="text-red-600 font-bold">55年体制が崩壊</strong>しました。</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white p-8 rounded-xl card border-b-4 border-pink-600">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-pink-500 pl-4">
+                    4. 激動の時代を総括：歴史を動かした3つの転換点
+                </h2>
+                <div class="space-y-6 text-gray-700">
+                    <h3 class="font-bold text-2xl mb-2 text-pink-700 flex items-center">
+                        <span data-lucide="Globe" class="w-6 h-6 mr-3"></span>
+                        国際秩序の転換：冷戦の終結
+                    </h3>
+                    <div class="p-3 bg-pink-100 rounded-lg text-lg border-l-4 border-pink-500 shadow-sm">
+                        <p>
+                            <strong class="text-red-600">1989年のマルタ会談</strong>
+                            での終結宣言、そして決定的な
+                            <strong class="text-red-600">1991年のソ連解体</strong>
+                            により、第二次世界大戦後続いた二極対立の国際構造が完全に崩壊しました。
+                        </p>
+                    </div>
+                    <h3 class="font-bold text-2xl mb-2 text-pink-700 flex items-center pt-4 border-t border-pink-200">
+                        <span data-lucide="BarChart" class="w-6 h-6 mr-3"></span>
+                        経済構造の変革：プラザ合意と円高
+                    </h3>
+                    <div class="p-3 bg-pink-200 rounded-lg text-lg border-l-4 border-pink-600 shadow-sm">
+                        <p>
+                            <strong class="text-red-600">1985年のプラザ合意</strong>
+                            は、日本の急速な円高を招き、後の
+                            <strong class="text-red-600">バブル経済と崩壊</strong>
+                            という国内経済の大きな波乱の起点となりました。
+                        </p>
+                    </div>
+                    <h3 class="font-bold text-2xl mb-2 text-pink-700 flex items-center pt-4 border-t border-pink-200">
+                        <span data-lucide="Users" class="w-6 h-6 mr-3"></span>
+                        国内政治の転換：55年体制の崩壊
+                    </h3>
+                    <div class="p-3 bg-pink-100 rounded-lg text-lg border-l-4 border-pink-500 shadow-sm">
+                        <p>
+                            <strong class="text-red-600">1993年、細川護熙内閣</strong>
+                            の誕生は、1955年の自民党結党以来続いた「55年体制」を終わらせ、日本の政治が
+                            <strong class="text-red-600">多党化・政権交代の時代</strong>
+                            へ移行する歴史的な瞬間でした。
+                        </p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Section 5: 激動の時代 年表 (1985年〜1993年) - ここに修正を集中 -->
+            <section class="bg-white p-8 rounded-xl card border-b-4 border-emerald-600">
+                <h2 class="text-3xl font-bold text-gray-800 mb-8 border-l-4 border-emerald-500 pl-4">
+                    5. 激動の時代 年表 (1985年〜1993年) <span data-lucide="Clock" class="w-6 h-6 ml-2 inline-block"></span>
+                </h2>
+                <div class="relative pl-8 md:pl-16">
+                    <!-- 縦の線 -->
+                    <div class="absolute left-4 md:left-8 top-0 bottom-0 w-1 bg-gray-300 rounded-full"></div>
+
+                    <!-- タイムラインアイテムのコンテナ -->
+                    <div class="space-y-10">
+                        
+                        <!-- 1985年: プラザ合意 / ペレストロイカ -->
+                        <div class="relative group">
+                            <!-- マーカー -->
+                            <div class="absolute left-2.5 md:left-6 top-2 w-3 h-3 md:w-4 md:h-4 bg-emerald-600 rounded-full ring-2 ring-white shadow-md"></div>
+                            
+                            <!-- クリック可能なメインコンテンツ -->
+                            <div class="timeline-item ml-6 md:ml-12 cursor-pointer transition duration-150 transform hover:scale-[1.01] active:scale-[0.99]" 
+                                 onclick="toggleExplanation(this)">
+                                
+                                <!-- visible summary -->
+                                <div class="summary-content p-4 bg-emerald-50 rounded-lg border-l-4 border-emerald-500 shadow-sm">
+                                    <p class="text-xl font-bold text-emerald-800 mb-1">1985年</p>
+                                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                                        <li>G5による<strong class="text-red-600">プラザ合意</strong>により急速な円高が進行</li>
+                                        <li>ソ連で<strong class="text-blue-600">ゴルバチョフ</strong>による<strong class="text-red-600">ペレストロイカ</strong>が開始</li>
+                                    </ul>
+                                    <p class="timeline-message text-xs text-indigo-500 mt-2 font-medium flex items-center">
+                                        タップで詳細を見る <span data-lucide="ChevronDown" class="w-4 h-4 ml-1"></span>
+                                    </p>
+                                </div>
+
+                                <!-- hidden explanation -->
+                                <div class="explanation-content hidden mt-3 p-4 bg-emerald-200 border-l-4 border-emerald-600 rounded-lg text-gray-800">
+                                    <h4 class="font-bold text-lg mb-2 text-emerald-900">詳細解説</h4>
+                                    <p><strong>プラザ合意:</strong> G5（日・米・英・仏・西独）がドル高是正のため協調介入することで合意。これにより日本の円が急騰し、後のバブル景気の遠因となりました。</p>
+                                    <p class="mt-2"><strong>ペレストロイカ:</strong> ソ連のゴルバチョフ書記長が進めた「建て直し（再構築）」を意味する改革。これに「グラスノスチ（情報公開）」が伴い、東欧の民主化運動を促しました。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 1988年: 牛肉・オレンジ輸入自由化 -->
+                        <div class="relative group">
+                            <!-- マーカー -->
+                            <div class="absolute left-2.5 md:left-6 top-2 w-3 h-3 md:w-4 md:h-4 bg-emerald-600 rounded-full ring-2 ring-white shadow-md"></div>
+                            
+                            <div class="timeline-item ml-6 md:ml-12 cursor-pointer transition duration-150 transform hover:scale-[1.01] active:scale-[0.99]" 
+                                 onclick="toggleExplanation(this)">
+                                 
+                                <div class="summary-content p-4 bg-emerald-100 rounded-lg border-l-4 border-emerald-500 shadow-sm">
+                                    <p class="text-xl font-bold text-emerald-800 mb-1">1988年</p>
+                                    <p class="text-gray-700"><strong class="text-blue-600">牛肉・オレンジの輸入自由化</strong>が決定</p>
+                                    <p class="timeline-message text-xs text-indigo-500 mt-2 font-medium flex items-center">
+                                        タップで詳細を見る <span data-lucide="ChevronDown" class="w-4 h-4 ml-1"></span>
+                                    </p>
+                                </div>
+
+                                <div class="explanation-content hidden mt-3 p-4 bg-emerald-200 border-l-4 border-emerald-600 rounded-lg text-gray-800">
+                                    <h4 class="font-bold text-lg mb-2 text-emerald-900">詳細解説</h4>
+                                    <p>日米間の貿易摩擦解消のために、日本がアメリカの要求を受け入れ、農産物市場の開放に踏み切った出来事です。これにより、日本の農産物市場が本格的に国際競争にさらされるきっかけとなりました。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 1989年: ベルリンの壁崩壊 / マルタ会談 / リクルート事件 -->
+                        <div class="relative group">
+                            <!-- マーカー -->
+                            <div class="absolute left-2.5 md:left-6 top-2 w-3 h-3 md:w-4 md:h-4 bg-emerald-600 rounded-full ring-2 ring-white shadow-md"></div>
+                            
+                            <div class="timeline-item ml-6 md:ml-12 cursor-pointer transition duration-150 transform hover:scale-[1.01] active:scale-[0.99]" 
+                                 onclick="toggleExplanation(this)">
+
+                                <div class="summary-content p-4 bg-emerald-50 rounded-lg border-l-4 border-emerald-500 shadow-sm">
+                                    <p class="text-xl font-bold text-emerald-800 mb-1">1989年</p>
+                                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                                        <li><strong class="text-red-600">ベルリンの壁が崩壊</strong>し、東西冷戦終結へ</li>
+                                        <li><strong class="text-blue-600">マルタ会談</strong>で米ソ両首脳が冷戦終結を宣言</li>
+                                        <li><strong class="text-red-600">リクルート事件</strong>により竹下内閣が退陣</li>
+                                    </ul>
+                                    <p class="timeline-message text-xs text-indigo-500 mt-2 font-medium flex items-center">
+                                        タップで詳細を見る <span data-lucide="ChevronDown" class="w-4 h-4 ml-1"></span>
+                                    </p>
+                                </div>
+
+                                <div class="explanation-content hidden mt-3 p-4 bg-emerald-200 border-l-4 border-emerald-600 rounded-lg text-gray-800">
+                                    <h4 class="font-bold text-lg mb-2 text-emerald-900">詳細解説</h4>
+                                    <p><strong>ベルリンの壁崩壊:</strong> 冷戦終結の象徴的な出来事。東欧の民主化が進行する中、東ドイツ市民が自由な移動を求め、壁が開放された。</p>
+                                    <p class="mt-2"><strong>マルタ会談:</strong> アメリカのブッシュ大統領とソ連のゴルバチョフ書記長が会談し、半世紀近く続いた冷戦の終結を公式に宣言した。</p>
+                                    <p class="mt-2"><strong>リクルート事件:</strong> 政治家や官僚が未公開株を受け取っていた贈収賄事件。政治不信を招き、竹下登内閣の総辞職につながった。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 1991年: ソ連解体 -->
+                        <div class="relative group">
+                            <!-- マーカー -->
+                            <div class="absolute left-2.5 md:left-6 top-2 w-3 h-3 md:w-4 md:h-4 bg-emerald-600 rounded-full ring-2 ring-white shadow-md"></div>
+                            
+                            <div class="timeline-item ml-6 md:ml-12 cursor-pointer transition duration-150 transform hover:scale-[1.01] active:scale-[0.99]" 
+                                 onclick="toggleExplanation(this)">
+
+                                <div class="summary-content p-4 bg-emerald-100 rounded-lg border-l-4 border-emerald-500 shadow-sm">
+                                    <p class="text-xl font-bold text-emerald-800 mb-1">1991年</p>
+                                    <p class="text-gray-700">ソビエト連邦が解体し、冷戦構造が完全に崩壊 </p>
+                                    <p class="timeline-message text-xs text-indigo-500 mt-2 font-medium flex items-center">
+                                        タップで詳細を見る <span data-lucide="ChevronDown" class="w-4 h-4 ml-1"></span>
+                                    </p>
+                                </div>
+
+                                <div class="explanation-content hidden mt-3 p-4 bg-emerald-200 border-l-4 border-emerald-600 rounded-lg text-gray-800">
+                                    <h4 class="font-bold text-lg mb-2 text-emerald-900">詳細解説</h4>
+                                    <p>ゴルバチョフの改革失敗と経済混乱の中、ソ連を構成する各共和国が次々に独立を宣言し、ソ連邦が正式に終焉を迎えました。これにより、冷戦後の国際社会はアメリカ一極体制へと移行しました。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 1992年: PKO協力法制定 -->
+                        <div class="relative group">
+                            <!-- マーカー -->
+                            <div class="absolute left-2.5 md:left-6 top-2 w-3 h-3 md:w-4 md:h-4 bg-emerald-600 rounded-full ring-2 ring-white shadow-md"></div>
+                            
+                            <div class="timeline-item ml-6 md:ml-12 cursor-pointer transition duration-150 transform hover:scale-[1.01] active:scale-[0.99]" 
+                                 onclick="toggleExplanation(this)">
+
+                                <div class="summary-content p-4 bg-emerald-50 rounded-lg border-l-4 border-emerald-500 shadow-sm">
+                                    <p class="text-xl font-bold text-emerald-800 mb-1">1992年</p>
+                                    <p class="text-gray-700"><strong class="text-blue-600">PKO協力法</strong>が制定され、自衛隊の海外派遣が可能に</p>
+                                    <p class="timeline-message text-xs text-indigo-500 mt-2 font-medium flex items-center">
+                                        タップで詳細を見る <span data-lucide="ChevronDown" class="w-4 h-4 ml-1"></span>
+                                    </p>
+                                </div>
+
+                                <div class="explanation-content hidden mt-3 p-4 bg-emerald-200 border-l-4 border-emerald-600 rounded-lg text-gray-800">
+                                    <h4 class="font-bold text-lg mb-2 text-emerald-900">詳細解説</h4>
+                                    <p>正式名称は「国際連合平和維持活動等に対する協力に関する法律」。湾岸戦争時に多額の資金援助のみで「人」を出さなかった日本への国際批判を受け、宮沢内閣の下で制定されました。これにより、自衛隊は国連の平和維持活動（PKO）に派遣される道が開かれました（初派遣はカンボジア）。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 1993年: 55年体制崩壊 / 米市場開放 -->
+                        <div class="relative group">
+                            <!-- マーカー -->
+                            <div class="absolute left-2.5 md:left-6 top-2 w-3 h-3 md:w-4 md:h-4 bg-emerald-600 rounded-full ring-2 ring-white shadow-md"></div>
+                            
+                            <div class="timeline-item ml-6 md:ml-12 cursor-pointer transition duration-150 transform hover:scale-[1.01] active:scale-[0.99]" 
+                                 onclick="toggleExplanation(this)">
+
+                                <div class="summary-content p-4 bg-emerald-100 rounded-lg border-l-4 border-emerald-500 shadow-sm">
+                                    <p class="text-xl font-bold text-emerald-800 mb-1">1993年</p>
+                                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                                        <li><strong class="text-red-600">細川護熙内閣</strong>が発足し、<strong class="text-red-600">55年体制が崩壊</strong></li>
+                                        <li><strong class="text-blue-600">米市場の部分開放</strong>が決定</li>
+                                    </ul>
+                                    <p class="timeline-message text-xs text-indigo-500 mt-2 font-medium flex items-center">
+                                        タップで詳細を見る <span data-lucide="ChevronDown" class="w-4 h-4 ml-1"></span>
+                                    </p>
+                                </div>
+
+                                <div class="explanation-content hidden mt-3 p-4 bg-emerald-200 border-l-4 border-emerald-600 rounded-lg text-gray-800">
+                                    <h4 class="font-bold text-lg mb-2 text-emerald-900">詳細解説</h4>
+                                    <p><strong>55年体制崩壊:</strong> 政治改革を巡る対立から自民党が分裂し、衆議院選挙後に細川護熙を首相とする非自民・非共産連立政権が誕生。1955年の結党以来続いた自民党一党優位体制（55年体制）が崩壊し、政権交代時代が始まりました。</p>
+                                    <p class="mt-2"><strong>米市場の部分開放:</strong> ウルグアイ・ラウンド交渉の中で、日本がアメリカの圧力により、長年の懸案だった米市場の部分的な開放を受け入れました。</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 6: 試験対策チェック (Quiz) -->
+            <section class="bg-white p-8 rounded-xl card">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-teal-500 pl-4">
+                    6. 試験対策チェック（四択問題）
+                </h2>
+                
+                <!-- 結果表示エリア -->
+                <div id="results-container" class="space-y-6 hidden">
+                    <!-- Results and explanations will be rendered here -->
+                </div>
+
+                <!-- クイズ本体 -->
+                <div id="quiz-container" class="space-y-8 text-gray-700">
+                    <!-- Quiz questions will be inserted here by JavaScript -->
+                </div>
+
+                <!-- アクションボタンエリア -->
+                <div id="quiz-actions" class="mt-8 pt-4 border-t border-teal-300 flex flex-col items-center">
+                    <p id="progress-display" class="text-xl font-bold text-teal-800 mb-4">
+                        4問中 0問回答済み
+                    </p>
+                    
+                    <button id="show-results-button" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-lg transition duration-150 transform hover:scale-105 shadow-md hidden" onclick="showResults()">
+                        回答を見る
+                    </button>
+
+                    <p id="show-results-message" class="text-sm text-gray-500 mt-2 hidden">
+                        全問に回答しました。「回答を見る」ボタンを押して結果を確認してください。
+                    </p>
+
+                    <button id="reset-button" class="mt-4 bg-teal-600 hover:bg-teal-700 text-white font-bold py-2 px-4 rounded-lg transition duration-150 transform hover:scale-105 shadow-md hidden" onclick="resetQuiz()">
+                        もう一度挑戦する
+                    </button>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-16 pt-6 border-t border-indigo-300">
+            <p class="text-sm text-gray-500">本情報は提供されたテキストに基づき作成されています。</p>
+        </footer>
+    </div>
+
+    <script>
+        // --- 年表インタラクション関数 ---
+
+        /**
+         * 年表の解説の表示・非表示を切り替える
+         * @param {HTMLElement} element - クリックされたタイムラインアイテムのコンテナ要素 (div.timeline-item)
+         */
+        function toggleExplanation(element) {
+            const explanation = element.querySelector('.explanation-content');
+            const message = element.querySelector('.timeline-message');
+            const chevron = element.querySelector('[data-lucide="ChevronDown"]');
+            
+            // 既に表示されている場合は非表示にし、他のアイテムの処理をスキップ
+            if (explanation && !explanation.classList.contains('hidden')) {
+                explanation.classList.add('hidden');
+                if (message) message.textContent = 'タップで詳細を見る'; // Nullチェック
+                if (chevron) chevron.classList.remove('rotate-180'); // Nullチェック
+                return;
+            }
+
+            // 他の開いている解説を閉じる (多重表示を防ぐ)
+            // クリックされたアイテム以外全てのタイムラインアイテムをチェックする
+            document.querySelectorAll('.timeline-item').forEach(item => {
+                if (item !== element) {
+                    const otherExplanation = item.querySelector('.explanation-content');
+                    const otherMessage = item.querySelector('.timeline-message');
+                    const otherChevron = item.querySelector('[data-lucide="ChevronDown"]');
+
+                    if (otherExplanation && !otherExplanation.classList.contains('hidden')) {
+                        otherExplanation.classList.add('hidden');
+                        if (otherMessage) otherMessage.textContent = 'タップで詳細を見る';
+                        if (otherChevron) otherChevron.classList.remove('rotate-180');
+                    }
+                }
+            });
+
+            // 自分自身の解説を表示
+            if (explanation) {
+                explanation.classList.remove('hidden');
+            }
+            // メッセージを更新
+            if (message) {
+                message.textContent = 'タップで閉じる';
+            }
+            // アイコンを回転
+            if (chevron) {
+                chevron.classList.add('rotate-180');
+            }
+
+            // アイコンを再描画（Tailwind transitionで回転させるため）
+            lucide.createIcons();
+        }
+
+
+        // --- クイズ関数 (前回から変更なし) ---
+        
+        // 表示する問題数
+        const DISPLAY_QUESTION_COUNT = 4;
+
+        // 全クイズデータ（8問に拡張）
+        const fullQuizData = [
+            {
+                question: "1985年に「ペレストロイカ」（改革）を推進したソ連の指導者は誰か？",
+                choices: ["①ブレジネフ", "②アンドロポフ", "③ゴルバチョフ", "④チェルネンコ"],
+                correct: 2, 
+                explanation: "ペレストロイカ（改革）を推進し、冷戦終結を導いたのはソ連のゴルバチョフ書記長です。"
+            },
+            {
+                question: "冷戦終結後、1991年に起こり、冷戦の最終段階を示す歴史的な出来事は何か？",
+                choices: ["①ベルリンの壁崩壊", "②ソ連の解体", "③マルタ会談", "④ドイツ統一"],
+                correct: 1, 
+                explanation: "冷戦の終結は1989年のマルタ会談で宣言されましたが、冷戦構造の完全な崩壊は1991年のソ連解体によってもたらされました。"
+            },
+            {
+                question: "1985年のG5で行われた「プラザ合意」がもたらした、日本経済への直接的な影響は何か？",
+                choices: ["①急速な円安の進行", "②消費税の導入", "③急速な円高の進行", "④牛肉・オレンジの輸入規制強化"],
+                correct: 2, 
+                explanation: "プラザ合意はドル高是正を目的としたため、結果として急速な円高が進行し、日本はバブル経済へと向かいます。"
+            },
+            {
+                question: "自民党結党以来初の政権交代となり、「55年体制が崩壊」した際に誕生した内閣は、どの人物が首相を務めたか？",
+                choices: ["①竹下登内閣", "②宮沢喜一内閣", "③海部俊樹内閣", "④細川護熙内閣"],
+                correct: 3, 
+                explanation: "1993年、自民党が分裂・下野し、日本新党の細川護熙氏を首相とする非自民・非共産連立政権が誕生し、55年体制は崩壊しました。"
+            },
+            {
+                question: "1980年代、対ソ連への強硬姿勢を示し「新冷戦」を主導したアメリカ大統領は誰か？",
+                choices: ["①カーター", "②ブッシュ", "③レーガン", "④クリントン"],
+                correct: 2,
+                explanation: "1980年代に「強いアメリカ」を掲げ、ソ連を「悪の帝国」と呼び新冷戦を主導したのは、レーガン大統領です。"
+            },
+            {
+                question: "1992年にカンボジアへ自衛隊が初派遣される根拠となった日本の法律は何か？",
+                choices: ["①国連協力法", "②PKO協力法", "③国際交流法", "④安全保障関連法"],
+                correct: 1,
+                explanation: "国際社会からの批判を受け、1992年に宮沢内閣の下で制定されたのは、自衛隊の海外派遣を可能にするPKO協力法です。"
+            },
+            {
+                question: "1993年の政権交代で、自民党を離党した勢力が結成した新党の一つで、首相を輩出したのは何か？",
+                choices: ["①社会党", "②日本新党", "③新進党", "④公明党"],
+                correct: 1,
+                explanation: "細川護熙氏が党首を務め、非自民連立政権の中心となったのは日本新党です。新進党は連立崩壊後の1994年に結成されました。"
+            },
+            {
+                question: "1980年代後半の貿易摩擦の原因となった、アメリカが抱えていた財政赤字と貿易赤字を指す言葉は何か？",
+                choices: ["①三角貿易", "②双子の赤字", "③三種の神器", "④プラザの呪い"],
+                correct: 1,
+                explanation: "アメリカの貿易赤字と財政赤字を合わせて「双子の赤字」と呼ばれ、ドル高を是正する必要性を生み、プラザ合意につながりました。"
+            }
+        ];
+
+        let currentQuizData = []; 
+        let userAnswers = Array(DISPLAY_QUESTION_COUNT).fill(null); 
+        
+        const quizContainer = document.getElementById('quiz-container');
+        const progressDisplay = document.getElementById('progress-display'); 
+        const resultsContainer = document.getElementById('results-container');
+
+        function shuffleArray(array) {
+            const shuffled = [...array];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
+
+        function selectRandomQuestions() {
+            const shuffledData = shuffleArray(fullQuizData);
+            currentQuizData = shuffledData.slice(0, DISPLAY_QUESTION_COUNT);
+        }
+
+        function resetQuiz() {
+            selectRandomQuestions();
+            userAnswers = Array(DISPLAY_QUESTION_COUNT).fill(null);
+            
+            resultsContainer.classList.add('hidden');
+            quizContainer.classList.remove('hidden');
+            document.getElementById('show-results-button').classList.add('hidden');
+            document.getElementById('show-results-message').classList.add('hidden');
+            document.getElementById('reset-button').classList.add('hidden');
+
+            renderQuiz();
+            updateProgressDisplay(); 
+        }
+
+        function updateProgressDisplay() {
+            const answeredCount = userAnswers.filter(a => a !== null).length;
+            progressDisplay.textContent = `${DISPLAY_QUESTION_COUNT}問中 ${answeredCount}問回答済み`;
+        }
+
+        function checkAnswer(questionIndex, choiceIndex, buttonElement) {
+            
+            const buttons = quizContainer.querySelectorAll(`[data-question-index="${questionIndex}"]`);
+            buttons.forEach(btn => {
+                btn.classList.remove('selected-answer', 'border-2'); 
+                btn.classList.remove('bg-gray-100'); 
+                btn.classList.add('option-button'); 
+            });
+
+            userAnswers[questionIndex] = choiceIndex;
+            
+            buttonElement.classList.remove('option-button'); 
+            buttonElement.classList.add('selected-answer', 'border-2'); 
+
+            updateProgressDisplay(); 
+
+            const answeredCount = userAnswers.filter(a => a !== null).length;
+            if (answeredCount === DISPLAY_QUESTION_COUNT) {
+                document.getElementById('show-results-button').classList.remove('hidden');
+                document.getElementById('show-results-message').classList.remove('hidden');
+            } else {
+                 document.getElementById('show-results-button').classList.add('hidden');
+                 document.getElementById('show-results-message').classList.add('hidden');
+            }
+        }
+        
+        function showResults() {
+            let finalScore = 0;
+            currentQuizData.forEach((data, index) => {
+                if (userAnswers[index] === data.correct) {
+                    finalScore++;
+                }
+            });
+
+            currentQuizData.forEach((data, index) => {
+                const isCorrect = (userAnswers[index] === data.correct);
+                const selectedChoiceIndex = userAnswers[index];
+                
+                const buttons = quizContainer.querySelectorAll(`[data-question-index="${index}"]`);
+                
+                buttons.forEach((btn, cIndex) => {
+                    btn.classList.remove('selected-answer', 'option-button', 'bg-gray-100', 'border-2', 'border');
+                    btn.disabled = true; 
+                    btn.classList.add('cursor-not-allowed');
+                    
+                    btn.innerHTML = data.choices[cIndex];
+
+                    if (cIndex === data.correct) {
+                        btn.classList.add('correct-answer', 'border-2', 'font-bold');
+                        btn.innerHTML += ' <span data-lucide="CheckCircle" class="w-5 h-5 ml-2 inline-block"></span>';
+                    } else if (cIndex === selectedChoiceIndex && !isCorrect) {
+                        btn.classList.add('incorrect-answer', 'border-2', 'font-bold');
+                        btn.innerHTML += ' <span data-lucide="XCircle" class="w-5 h-5 ml-2 inline-block"></span>';
+                    } else {
+                         btn.classList.add('bg-gray-100', 'border');
+                    }
+                });
+            });
+
+            quizContainer.classList.add('hidden');
+            document.getElementById('show-results-button').classList.add('hidden');
+            document.getElementById('show-results-message').classList.add('hidden');
+            
+            resultsContainer.classList.remove('hidden');
+            document.getElementById('reset-button').classList.remove('hidden');
+
+            const totalQuestions = currentQuizData.length;
+            const accuracy = Math.round((finalScore / totalQuestions) * 100);
+
+            const scoreHtml = `
+                <div class="p-6 bg-blue-100 rounded-lg border-2 border-blue-500 mb-6 text-center shadow-lg">
+                    <p class="text-3xl font-extrabold text-blue-800">
+                        最終結果: ${finalScore} / ${totalQuestions} 問
+                    </p>
+                    <p class="text-xl text-blue-700 mt-2">
+                        正答率: ${accuracy}%
+                    </p>
+                </div>
+            `;
+
+            let explanationHtml = '';
+            
+            if (finalScore < totalQuestions) {
+                 explanationHtml += `<h3 class="text-2xl font-bold text-red-700 mb-4 pt-4 border-t border-red-300">間違えた問題の解説</h3>`;
+            } else {
+                 explanationHtml += `<h3 class="text-2xl font-bold text-green-700 mb-4 pt-4 border-t border-green-300">🎉 全問正解です！素晴らしい！</h3>`;
+            }
+
+            currentQuizData.forEach((data, index) => {
+                const isCorrect = (userAnswers[index] === data.correct);
+                const selectedChoiceIndex = userAnswers[index];
+                
+                if (!isCorrect) {
+                    const selectedChoiceText = (selectedChoiceIndex !== null && selectedChoiceIndex >= 0) ? 
+                                                 data.choices[selectedChoiceIndex] : 
+                                                 "（未回答）"; 
+
+                    explanationHtml += `
+                        <div class="p-4 bg-red-50 border-l-4 border-red-500 rounded-lg mb-4 shadow-sm">
+                            <p class="font-bold text-red-700 mb-2">問題: ${data.question}</p>
+                            <p class="text-sm mb-1">あなたの回答: <strong class="text-red-600 font-bold">${selectedChoiceText}</strong> ${(selectedChoiceIndex !== null ? ' (間違い)' : '')}</p>
+                            <p class="text-sm">正解: <strong class="text-green-600 font-bold">${data.choices[data.correct]}</strong></p>
+                            <p class="mt-2 text-base">${data.explanation}</p>
+                        </div>
+                    `;
+                }
+            });
+            
+            resultsContainer.innerHTML = scoreHtml + explanationHtml;
+            lucide.createIcons();
+            updateProgressDisplay(); 
+        }
+
+        function renderQuiz() {
+            quizContainer.innerHTML = ''; 
+            
+            currentQuizData.forEach((data, qIndex) => { 
+                const selectedChoice = userAnswers[qIndex];
+                const isSelected = selectedChoice !== null; 
+
+                const questionElement = document.createElement('div');
+                questionElement.className = 'p-5 bg-teal-50 rounded-xl border border-teal-200';
+                
+                let html = `<p class="text-xl font-semibold mb-4 text-teal-800">${qIndex + 1}. ${data.question.replace(/^\d\.\s*/, '')}</p>`; 
+                html += `<div class="grid grid-cols-1 md:grid-cols-2 gap-3">`;
+
+                data.choices.forEach((choice, cIndex) => {
+                    let buttonClass = 'p-3 rounded-lg text-lg text-left transition duration-150 flex items-center justify-between ';
+                    
+                    buttonClass += 'option-button';
+
+                    if (isSelected && cIndex === selectedChoice) {
+                        buttonClass = buttonClass.replace('option-button', '');
+                        buttonClass += ' selected-answer border-2';
+                    }
+
+                    html += `<button 
+                                class="${buttonClass}" 
+                                data-question-index="${qIndex}" 
+                                data-choice-index="${cIndex}" 
+                                onclick="checkAnswer(${qIndex}, ${cIndex}, this)">
+                                ${choice}
+                             </button>`;
+                });
+
+                html += `</div>`;
+                questionElement.innerHTML = html;
+                quizContainer.appendChild(questionElement);
+            });
+            
+            lucide.createIcons();
+        }
+
+        // 初期ロード時にクイズをレンダリング
+        document.addEventListener('DOMContentLoaded', () => {
+             selectRandomQuestions();
+             renderQuiz();
+             updateProgressDisplay();
+             lucide.createIcons();
+        });
+    </script>
+
+</body>
+</html>
